@@ -1,1 +1,1 @@
-Welcome to the rustedanvil wiki!
+# Welcome to the rustedanvil wiki
